@@ -1,0 +1,79 @@
+{
+  "referencia_a4_hz": 440.0,
+  "padrao_eadgbe": [
+    {
+      "corda": "6ª (mais grossa)",
+      "nota_cifra": "E2",
+      "nota_pt": "Mi grave",
+      "midi": 40,
+      "freq_hz": 82.41
+    },
+    {
+      "corda": "5ª",
+      "nota_cifra": "A2",
+      "nota_pt": "Lá",
+      "midi": 45,
+      "freq_hz": 110.0
+    },
+    {
+      "corda": "4ª",
+      "nota_cifra": "D3",
+      "nota_pt": "Ré",
+      "midi": 50,
+      "freq_hz": 146.83
+    },
+    {
+      "corda": "3ª",
+      "nota_cifra": "G3",
+      "nota_pt": "Sol",
+      "midi": 55,
+      "freq_hz": 196.0
+    },
+    {
+      "corda": "2ª",
+      "nota_cifra": "B3",
+      "nota_pt": "Si",
+      "midi": 59,
+      "freq_hz": 246.94
+    },
+    {
+      "corda": "1ª (mais fina)",
+      "nota_cifra": "E4",
+      "nota_pt": "Mi agudo",
+      "midi": 64,
+      "freq_hz": 329.63
+    }
+  ],
+  "alternativas": [
+    {
+      "nome": "Padrão (Standard)",
+      "cordas": "E2 – A2 – D3 – G3 – B3 – E4",
+      "uso": "MPB, sertanejo, pop, rock, erudito"
+    },
+    {
+      "nome": "Meio tom abaixo (Eb)",
+      "cordas": "Eb2 – Ab2 – Db3 – Gb3 – Bb3 – Eb4",
+      "uso": "Reduz tensão das cordas e facilita voz aguda"
+    },
+    {
+      "nome": "Drop D",
+      "cordas": "D2 – A2 – D3 – G3 – B3 – E4",
+      "uso": "Rock, folk e graves estendidos em Ré"
+    },
+    {
+      "nome": "DADGAD",
+      "cordas": "D2 – A2 – D3 – G3 – A3 – D4",
+      "uso": "Fingerstyle, música celta e acordes suspensos"
+    },
+    {
+      "nome": "Open G (Sol aberto)",
+      "cordas": "D2 – G2 – D3 – G3 – B3 – D4",
+      "uso": "Blues, slide guitar e viola caipira adaptada"
+    },
+    {
+      "nome": "Open D (Ré aberto)",
+      "cordas": "D2 – A2 – D3 – F#3 – A3 – D4",
+      "uso": "Fingerstyle acústico e acompanhamentos abertos"
+    }
+  ]
+}
