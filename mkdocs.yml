@@ -1,0 +1,10 @@
+site_name: "Referência de Afinação de Violão em Hz (ISO 16)"
+site_description: "Tabela técnica aberta (`afinacoes-violao-hz.csv` e `.json`) baseada no padrão ISO 16 (`A4 = 440 Hz`) com frequências fundamentais das 6 cordas do violão e principais afinações alte"
+site_url: https://referencia-afinacao-violao-hz.readthedocs.io/en/latest/
+repo_url: https://github.com/nyxmkt/referencia-afinacao-violao-hz
+theme:
+  name: readthedocs
+nav:
+  - Referência e Dados Abertos: index.md
+exclude_docs: |
+  /index.html
